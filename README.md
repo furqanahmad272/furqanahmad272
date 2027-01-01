@@ -4,84 +4,85 @@
 
 📍 Xi'an, China
 
-[Portfolio](https://furqanahmad272.github.io/) · [LinkedIn](https://www.linkedin.com/in/furqanahmad272/) · [Google Scholar](https://scholar.google.com/citations?user=VzzCjW8AAAAJ&hl=en) · [GitHub](https://github.com/furqanahmad272)
+[Portfolio](https://furqanahmad272.github.io/) · [LinkedIn](https://www.linkedin.com/in/furqanahmad272/) · [Google Scholar](https://scholar.google.com/citations?user=VzzCjW8AAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-1515-7225)
 
 ## About
 
-I am a Computer Science research student (PhD, September 2023–present; expected July 2027) based in Xi'an, China. My research focuses on human-centred AI, mobile healthcare, AIoT, wearable computing, health informatics and explainable machine learning. I also work as an AI Engineer, developing production-oriented AI models and applications for healthcare and real-time decision support.
+I am a Computer Science research student (PhD, September 2023–present; expected July 2027) based in Xi'an, China, with over five years of academic and industry experience. My work focuses on software-defined systems, edge computing and their integration for human-centred, scalable smart healthcare, bridging theory and real-world innovation. I also work as an AI Engineer on scalable AI solutions.
 
 ## Research interests
 
-- Human-Centered AI and human–computer interaction
-- Mobile healthcare and health informatics
-- AIoT, wearable computing and sensor-based health monitoring
-- Explainable AI (XAI) and interpretable machine learning
-- Federated learning and privacy-preserving healthcare systems
-- Computer vision and deep learning
-- AI in education and personalised learning systems
+- Human Centered AI
+- Mobile Healthcare
+- Artificial Intelligence of Things (AIoT)
+- Edge AI, wearable computing and software-defined systems
+
+## Research groups
+
+- **NeuraSec Research Group** — AI security and intelligent systems, spanning cybersecurity, deep learning, NLP and explainable AI.
+- **SYNTERA Research Group** — Applied AI and connected systems for health, agriculture, education, IoT and mobility.
 
 ## Education
 
 - **PhD in Computer Science** — September 2023–present (expected July 2027)
-- **MS in Computer Science** — University of Lahore, Pakistan (2020–2022)
-- **BS in Computer Science** — University of Lahore, Pakistan (2016–2020)
-- **Bachelor of Education (B.Ed.)** — Allama Iqbal Open University, Pakistan (2019–2021)
+- **MS in Computer Science** — National Textile University, Faisalabad (2020–2022). CGPA: 3.35/4.00. Thesis: Detection of Distributed Denial-of-Service (DDoS) Attacks in Software Defined Networks.
+- **BS in Computer Science** — University of Agriculture Faisalabad (2016–2020). CGPA: 3.44/4.00. Thesis: Design and Assessment of a User-Friendly Interface for an Online Ecommerce Platform.
+- **Bachelor of Education (B.Ed. 1.5 year)** — University of Agriculture Faisalabad (2022–2023). CGPA: 2.55/4.00.
 
 ## Experience
 
-### AI Engineer — TechnoGenix, Lahore, Pakistan (January 2025–present)
+### AI Engineer — Sagacitech Systems (Pvt.) Ltd., remote (January 2025–present)
 
-- Developed and deployed AI models for healthcare applications, including disease prediction and patient monitoring.
-- Designed real-time data pipelines for wearable and IoT devices.
-- Implemented deep learning models for medical image analysis and health data prediction.
-- Optimised model performance for edge deployment in healthcare settings.
+- Working remotely with the Lahore-based engineering team.
+- End-to-end development of scalable AI solutions, integrating iterative feedback loops to ensure transparency.
 
-### Computer Science Lecturer — Superior College University, Lahore, Pakistan (October 2022–December 2024)
+### Computer Science Lecturer — Superior College University, Toba Tek Singh (October 2022–December 2024)
 
-- Taught undergraduate Computer Science courses, including programming, data structures, algorithms and artificial intelligence.
-- Supervised student projects and research activities in AI and machine learning.
-- Developed course materials and assessments aligned with industry standards.
+- Designed, prepared and delivered lectures, tutorials and practical sessions across core Computer Science areas, including programming, algorithms, software engineering, databases, AI and networking.
+- Supervised undergraduate projects, providing guidance in research methods, technical writing and innovation.
 
-### IT Support Specialist — University of Lahore, Pakistan (January 2021–September 2022)
+### Officer IT / Networks — Al Nasr Textiles Ltd., Lahore (August 2019–September 2021)
 
-- Provided technical support for computer systems, networks and software applications.
-- Maintained and troubleshot hardware, software and network infrastructure.
-- Assisted faculty and students with technology-related issues and training.
+- Implemented and managed network security protocols, firewalls and access controls.
+- Administered servers, databases and cloud services, ensuring smooth integration with network systems.
 
 ## Publications
 
-1. **Smart Learning Analytics: AI-Driven Approaches for Personalized Education in Digital Learning Environments** — *International Journal of Advanced Research in Science, Communication and Technology (IJARSCT)*, 2025. (Accepted)
-2. **Optimizing AIoT-Enabled Digital Twins for Predictive Maintenance in Smart Manufacturing** — *Journal of Intelligent Manufacturing and Special Equipment*, 2025. (Accepted)
-3. **Integrating Human-Centered Design in AIoT Systems: A Framework for Enhanced User Experience in Smart Environments** — *Journal of Human-Computer Interaction*, 2025. (Under review)
-4. **Enhancing Cybersecurity in IoT Networks: A Machine Learning Approach for Intrusion Detection** — *IEEE Access*, 2024.
-5. **Federated Learning for Privacy-Preserving Healthcare Systems: A Comprehensive Survey** — *Journal of Medical Systems*, 2023.
-6. **DDoS attack detection using machine learning** — *Journal of Physics: Conference Series*, 2023.
-7. **Plant disease detection using machine learning** — *PLoS One*, 2021.
+1. **Programmable Context-Aware Orchestration of Collaborative Inference Using Software-Defined AIoT in Personal Healthcare Wearables** — Ahmad, F. et al. *Green, Pervasive, and Cloud Computing (GPC 2025)*, Lecture Notes in Computer Science, vol. 16498, Springer, 2027. DOI: https://doi.org/10.1007/978-981-92-2194-3_19
+2. **LDDS-1D-ResNet: Edge-Deployable 1D CNN for Wearable Breast Cancer Detection via Thermal Sensing** — Kiran, K., Zhang, Y., Ahmad, F. et al. *Companion of the 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp Companion '26)*. DOI: https://doi.org/10.1145/3798063.3838820
+3. **Enabling Robust and Secure Touch-to-Access Pairing via Dynamic Dual-Channel Exchange** — Zhakas, B., Zhang, Y., Pyrkova, A. and Ahmad, F. *National Conference on Pervasive Computing (PCC 2026)*, China Computing Federation. (Accepted)
+4. **Software-Defined Artificial Intelligence of Things in Mobile Healthcare: A Survey** — Ahmad, F. et al. *ACM Computing Surveys*, 2026. (Under revision)
+5. **Lightweight Deep Anomaly Detectors for Heterogeneous, Resource-Constrained IoT Devices** — Ahmed, H., Ahmad, F. et al. *ACM Transactions on Embedded Computing Systems*, 2026. (Under review)
+6. **Detection and Mitigation of Malicious DDoS Floods in Software Defined Networks** — Ahmad, F., ur Rehman, U. and Saleem, M., 2023.
+7. **Plant growth promoting rhizobacteria improve growth and yield related attributes of chili under low nitrogen availability** — Raza, A. et al. *PLoS One* 16(12), e0261468, 2021.
 
-## Selected projects
+## Research projects
 
-- **AI-Powered Health Monitoring System** — Wearable device integration for continuous health monitoring, using machine learning for anomaly detection and predictive health analytics.
-- **Smart Learning Analytics Platform** — AI-driven personalised learning system using student performance data to provide adaptive recommendations and insights.
-- **IoT-Based Smart Home Automation** — AIoT system for intelligent home automation with voice control and predictive energy management.
-- **Medical Image Analysis Tool** — Deep learning model for medical image classification and disease detection with explainable AI features.
-- **Federated Learning Framework for Healthcare** — Privacy-preserving machine learning framework for collaborative healthcare research without data sharing.
-- **Cybersecurity Threat Detection System** — Real-time intrusion detection system for IoT networks using advanced machine learning algorithms.
-- **Digital Twin for Predictive Maintenance** — AIoT-enabled digital twin system for industrial equipment monitoring and predictive maintenance.
+- **GazeSimEdu: Personalized Generative Student Agents for Visual Attention Simulation and Instructional Review** — Gaze-aware generative student agents to simulate learner attention and support personalised, adaptive online learning.
+- **Physics-Guided Breast Tumor Characterization Using Sparse Wearable Thermal Sensing** (in progress) — Physics-guided modelling of heat transfer and thermal recovery dynamics from sparse wearable thermal sensors.
+- **Sensor-wise Thermal Recovery Dynamics for On-Device Wearable Breast Abnormality Screening** (in progress) — Lightweight, microcontroller-deployable AI analysing sensor-wise thermal recovery patterns.
+- **Lightweight Spatio-Temporal Siamese Learning for Bilateral Breast Cancer Detection Using Smart Wearables** (in progress) — Lightweight Siamese network comparing bilateral thermal signatures for on-device detection.
+- **RGB-DINO-Gaze: Label-Efficient Gaze Estimation via Self-Supervised Learning** (2025) — Self-supervised gaze estimation reducing annotation requirements.
+- **AnyGaze: Lightweight Gaze Estimation for Camera-Based Interaction on Embedded Devices** — Lightweight gaze sensing for coarse directional input on embedded devices.
+- **Smart Eye Tracking System for Driver's Fatigue Detection** (2026) — Deep-learning eye tracking with glare compensation for pupil, iris and corneal glint detection.
 
 ## Skills
 
-- **Programming:** Python, Java, C++, JavaScript, SQL, R
-- **AI / ML:** TensorFlow, PyTorch, Scikit-learn, Keras, OpenCV, NLP, computer vision
-- **IoT / AIoT:** Arduino, Raspberry Pi, sensor integration, edge computing, MQTT
-- **Web and data:** HTML/CSS, React, Node.js, Flask, Django, MongoDB, MySQL, PostgreSQL
-- **Tools:** Git, Docker, Kubernetes, AWS, Azure, Linux, Jupyter
+- C/C++ and Python programming
+- Machine learning and deep learning
+- Simulations and hardware prototypes
+- Research and development
 
-## Awards and honours
+## Certifications and awards
 
-- Merit-based Scholarship (2023–2027)
-- Best Research Paper Award — International Conference on AI and Healthcare, 2024
-- Outstanding Academic Achievement — MS Computer Science, University of Lahore, 2022
-- Dean's List — BS Computer Science, University of Lahore (2018–2020)
+- Best Researcher Award — Ubiquitous Computing and Wearable AI Research Group, Xi'an, China (2025)
+- Certified in Data Analytics and Business Intelligence — DigiSkills.pk (2023)
+- Certified Web Developer — Career Institute, Faisalabad (2018)
+
+## Languages
+
+- Urdu — mother tongue
+- English — B2 (independent user)
 
 ## Contact
 
@@ -89,3 +90,4 @@ I am a Computer Science research student (PhD, September 2023–present; expecte
 - Portfolio: https://furqanahmad272.github.io/
 - LinkedIn: https://www.linkedin.com/in/furqanahmad272/
 - Google Scholar: https://scholar.google.com/citations?user=VzzCjW8AAAAJ&hl=en
+- ORCID: 0000-0002-1515-7225
